@@ -6,7 +6,7 @@
 
 ## Carts
 - Able to get the current user's store cart with items and details
-- Able to add / edit / delete items out of user's store cart
+- Able to add, edit, and delete items out of user's store cart
 
 ## Reviews
 - Able to create a review of an item in the store
