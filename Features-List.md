@@ -21,3 +21,7 @@
 - Each wishlist is unique to a specific user
 - Able to return all items on a user's wishlist
 - Able to add, edit and delete items from user's wishlist
+
+## Search
+- Able to search store for specific items and have them returned
+- Able to filter search based on store item's specific make/model
