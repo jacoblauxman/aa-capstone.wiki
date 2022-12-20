@@ -25,3 +25,6 @@
 ## Search
 - Able to search store for specific items and have them returned
 - Able to filter search based on store item's specific make/model
+
+## Theme
+- Able to change site theme from 'day' to 'night' mode
