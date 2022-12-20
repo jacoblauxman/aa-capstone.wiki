@@ -12,5 +12,5 @@ Intended Features List
 ## [User Stories](wiki/User-Stories)
 User Stories
 
-## [Wireframe Reference Site Examples](wiki/Wireframe-Reference-Site-Examples)
+## [Wireframe Reference Site Examples](wiki/Wireframe---Reference-Site-Examples)
 Wireframe References of the target site
