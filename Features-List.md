@@ -28,3 +28,4 @@
 
 ## Theme
 - Able to change site theme from 'day' to 'night' mode
+- Able to toggle with use of a simple and clearly labeled button
