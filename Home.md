@@ -1,4 +1,4 @@
-# Welcome to my aA Capstone Project's wiki!
+# Welcome to the GameBaux Project's wiki!
 
 
 ## [Database Schema](wiki/Database-Schema)
