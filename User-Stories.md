@@ -9,16 +9,14 @@
   * When invalid data's entered on the sign-up form:
     * The site should inform of validations that failed to pass with the form
 
-### Log in
+### Login
 
-* As preexisting user of the site, I want to be able to log in to the website via a log-in form.
+* As preexisting user of the site, I want to be able to log in to the website via a login form.
   * When logging in:
     * Should be able to enter email and password on a form.
     * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+  * When I enter invalid data on the login form:
+    * I would like the website to inform me of the validations that failed to pass with the form
 
 ### Demo User
 
