@@ -40,3 +40,10 @@
 ![gamestop-splash-wireframe-annotation](https://user-images.githubusercontent.com/105457720/208747472-861f3bff-9c75-4cf3-ad7c-86a5e235f431.jpg)
 
 
+
+## Single Item's Reviews Page
+
+![Screenshot 2022-12-20 at 11 59 00 AM](https://user-images.githubusercontent.com/105457720/208747407-417772d6-a614-4a10-aa92-3442a416d996.png)
+
+### Annotated:
+
