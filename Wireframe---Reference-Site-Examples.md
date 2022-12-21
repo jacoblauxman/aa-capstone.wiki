@@ -43,7 +43,8 @@
 
 ## Single Item's Reviews Page
 
-![Screenshot 2022-12-20 at 11 59 00 AM](https://user-images.githubusercontent.com/105457720/208747407-417772d6-a614-4a10-aa92-3442a416d996.png)
+![Screenshot 2022-12-21 at 1 11 41 PM](https://user-images.githubusercontent.com/105457720/208994762-da2baeee-0363-4b31-bdec-1860ba1c3580.png)
+
 
 ### Annotated:
 
