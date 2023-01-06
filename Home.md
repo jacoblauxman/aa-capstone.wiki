@@ -14,3 +14,7 @@ User Stories
 
 ## [Wireframe Reference Site Examples](wiki/Wireframe---Reference-Site-Examples)
 Wireframe References of the target site
+
+
+## [Redux State (Store State)](wiki/Redux-State-(Store-Shape))
+Examples of frontend Store Shape
