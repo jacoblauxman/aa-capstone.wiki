@@ -6,10 +6,6 @@
     user: {}
   },
 
-  cart: {
-    allItems: {}
-  },
-
   items: {
     items: {},
     oneItem: {}
@@ -18,6 +14,10 @@
   reviews: {
     oneItem: {},
     user: {}
+  },
+
+  cart: {
+    allItems: {}
   }
 }
 ```
