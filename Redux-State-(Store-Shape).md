@@ -24,7 +24,7 @@
 
 ## Browser Shape Example
 
-![Screenshot 2023-01-05 at 5 22 45 PM](https://user-images.githubusercontent.com/105457720/210904875-5d023f0c-9cf5-4c84-a932-e97be3131e01.png)
+![Screenshot 2023-01-05 at 5 29 15 PM](https://user-images.githubusercontent.com/105457720/210905451-c711f473-7f00-4a07-bf81-b162fad2d3e8.png)
 
 
 
